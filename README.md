@@ -7,33 +7,33 @@ Camunda Platform examples is a collection of focused usage examples for the [Cam
 
 | Camunda Version | Link                                                                  | Checkout command      |
 |-----------------|-----------------------------------------------------------------------|-----------------------|
-| Latest          | [Master branch](https://github.com/camunda/camunda-bpm-examples)      | `git checkout master` |
-| 7.22            | [7.22 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.22) | `git checkout 7.22`   |
-| 7.21            | [7.21 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.21) | `git checkout 7.21`   |
-| 7.20            | [7.20 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.20) | `git checkout 7.20`   |
-| 7.19            | [7.19 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.19) | `git checkout 7.19`   |
-| 7.18            | [7.18 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.18) | `git checkout 7.18`   |
-| 7.17            | [7.17 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.17) | `git checkout 7.17`   |
-| 7.16            | [7.16 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.16) | `git checkout 7.16`   |
-| 7.15            | [7.15 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.15) | `git checkout 7.15`   |
-| 7.14            | [7.14 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.14) | `git checkout 7.14`   |
-| 7.13            | [7.13 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.13) | `git checkout 7.13`   |
-| 7.12            | [7.12 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.12) | `git checkout 7.12`   |
-| 7.11            | [7.11 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.11) | `git checkout 7.11`   |
-| 7.10            | [7.10 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.10) | `git checkout 7.10`   |
-| 7.9             | [7.9 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.9)   | `git checkout 7.9`    |
-| 7.8             | [7.8 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.8)   | `git checkout 7.8`    |
-| 7.7             | [7.7 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.7)   | `git checkout 7.7`    |
-| 7.6             | [7.6 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.6)   | `git checkout 7.6`    |
-| 7.5             | [7.5 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.5)   | `git checkout 7.5`    |
-| 7.4             | [7.4 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.4)   | `git checkout 7.4`    |
-| 7.3             | [7.3 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.3)   | `git checkout 7.3`    |
-| 7.2             | [7.2 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.2)   | `git checkout 7.2`    |
-| 7.1             | [7.1 tag](https://github.com/camunda/camunda-bpm-examples/tree/7.1)   | `git checkout 7.1`    |
+| Latest          | [Master branch](https://github.com/camunda/Purposes)      | `git checkout master` |
+| 7.22            | [7.22 tag](https://github.com/camunda/Purposes/tree/7.22) | `git checkout 7.22`   |
+| 7.21            | [7.21 tag](https://github.com/camunda/Purposes/tree/7.21) | `git checkout 7.21`   |
+| 7.20            | [7.20 tag](https://github.com/camunda/Purposes/tree/7.20) | `git checkout 7.20`   |
+| 7.19            | [7.19 tag](https://github.com/camunda/Purposes/tree/7.19) | `git checkout 7.19`   |
+| 7.18            | [7.18 tag](https://github.com/camunda/Purposes/tree/7.18) | `git checkout 7.18`   |
+| 7.17            | [7.17 tag](https://github.com/camunda/Purposes/tree/7.17) | `git checkout 7.17`   |
+| 7.16            | [7.16 tag](https://github.com/camunda/Purposes/tree/7.16) | `git checkout 7.16`   |
+| 7.15            | [7.15 tag](https://github.com/camunda/Purposes/tree/7.15) | `git checkout 7.15`   |
+| 7.14            | [7.14 tag](https://github.com/camunda/Purposes/tree/7.14) | `git checkout 7.14`   |
+| 7.13            | [7.13 tag](https://github.com/camunda/Purposes/tree/7.13) | `git checkout 7.13`   |
+| 7.12            | [7.12 tag](https://github.com/camunda/Purposes/tree/7.12) | `git checkout 7.12`   |
+| 7.11            | [7.11 tag](https://github.com/camunda/Purposes/tree/7.11) | `git checkout 7.11`   |
+| 7.10            | [7.10 tag](https://github.com/camunda/Purposes/tree/7.10) | `git checkout 7.10`   |
+| 7.9             | [7.9 tag](https://github.com/camunda/Purposes/tree/7.9)   | `git checkout 7.9`    |
+| 7.8             | [7.8 tag](https://github.com/camunda/Purposes/tree/7.8)   | `git checkout 7.8`    |
+| 7.7             | [7.7 tag](https://github.com/camunda/Purposes/tree/7.7)   | `git checkout 7.7`    |
+| 7.6             | [7.6 tag](https://github.com/camunda/Purposes/tree/7.6)   | `git checkout 7.6`    |
+| 7.5             | [7.5 tag](https://github.com/camunda/Purposes/tree/7.5)   | `git checkout 7.5`    |
+| 7.4             | [7.4 tag](https://github.com/camunda/Purposes/tree/7.4)   | `git checkout 7.4`    |
+| 7.3             | [7.3 tag](https://github.com/camunda/Purposes/tree/7.3)   | `git checkout 7.3`    |
+| 7.2             | [7.2 tag](https://github.com/camunda/Purposes/tree/7.2)   | `git checkout 7.2`    |
+| 7.1             | [7.1 tag](https://github.com/camunda/Purposes/tree/7.1)   | `git checkout 7.1`    |
 
 If you clone this repository, use the checkout commands to access the sources for the desired version.
 
-## Overview
+# Purposes
 
 * [Getting Started with Camunda Platform](#getting-started-with-camunda-platform)
 * [BPMN 2.0 & Process Implementation](#bpmn-20--process-implementation-examples)
