@@ -33,7 +33,7 @@ Camunda Platform examples is a collection of focused usage examples for the [Cam
 
 If you clone this repository, use the checkout commands to access the sources for the desired version.
 
-# BMD
+# Extreme
 
 * [Getting Started with Camunda Platform](#getting-started-with-camunda-platform)
 * [BPMN 2.0 & Process Implementation](#bpmn-20--process-implementation-examples)
